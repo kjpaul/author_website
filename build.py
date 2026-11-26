@@ -863,6 +863,20 @@ def build_errata_pages():
     )
 
 
+def build_lists_page():
+    """The page where a reader manages their email lists (/lists/). The work is
+    done by static/js/lists.js and handleLists in functions/index.js. The offer
+    to apply for an advance copy shows only until the featured volume is out."""
+    _, _, vol = featured_book()
+    render_template(
+        "pages/lists.html",
+        os.path.join(OUTPUT_DIR, "lists", "index.html"),
+        title="Manage email lists",
+        description="Choose which emails you get from Paul G. de Jong: book releases, monthly news and blog posts.",
+        arc_open=bool(vol) and vol.get("status") != "published",
+    )
+
+
 def build_404():
     render_template(
         "pages/error-404.html",
@@ -1230,6 +1244,26 @@ def write_metadata_md():
         if d["short_description"]:
             w(f"**Short description** (cards and the page hero). {d['short_description']}")
             w("")
+        # Optional fields that only some entries carry in series.json: the
+        # foreword, the cover credits and the back-cover copy. They are listed
+        # here, and under "Still empty" until filled. No page prints them yet.
+        src = vol or book
+        optional = []
+        for key, sub, label in OPTIONAL_BOOK_FIELDS:
+            if key not in src:
+                continue
+            value = src[key]
+            if sub:
+                value = (value or {}).get(sub, "")
+            optional.append((label, value))
+            if not value:
+                empties.append(f"{d['full_title']}: {label[0].lower() + label[1:]}")
+        if optional:
+            w("| Optional field | Value |")
+            w("|---|---|")
+            for label, value in optional:
+                w(f"| {label} | {value or '(empty)'} |")
+            w("")
         # What is still missing for a book that has release data.
         if d["editions"]:
             for ed in d["editions"]:
@@ -1259,8 +1293,19 @@ def write_metadata_md():
     print(f"  Built: {METADATA_MD}")
 
 
+# Optional fields of a volume or book in series.json that METADATA.md lists:
+# (key, sub-key or None, label).
+OPTIONAL_BOOK_FIELDS = [
+    ("foreword", "by", "Foreword, writer"),
+    ("foreword", "credit_line", "Foreword, credit line"),
+    ("cover_credits", "design", "Cover credit, design"),
+    ("cover_credits", "photo", "Cover credit, Earth photograph"),
+    ("back_cover_copy", None, "Back-cover copy"),
+]
+
+
 # --- Review page ---
-REVIEW_MD = os.path.join(CONTENT_DIR, "review.md")
+REVIEW_MD =os.path.join(CONTENT_DIR, "review.md")
 REVIEW_BOOKS_MARKER = "<!-- books -->"
 
 # Stores shown as buttons, in display order. Keys match the `review` block
@@ -1406,7 +1451,7 @@ def build_review_page():
 # --- Sitemap ---
 # Output paths (relative to public/, forward slashes) left out of the sitemap:
 # error page, the errata admin dashboard, and the post-subscribe thank-you.
-SITEMAP_EXCLUDE = {"404.html", "errata/admin/index.html", "thanks/index.html"}
+SITEMAP_EXCLUDE = {"404.html", "errata/admin/index.html", "thanks/index.html", "lists/index.html"}
 
 
 def build_sitemap():
@@ -1462,6 +1507,7 @@ def copy_tree(src, dst, label):
 PAGE_MAP = {
     "content/code.md": "code",
     "content/contact.md": "contact",
+    "content/making-math-fun.md": "making-math-fun",
     "content/privacy.md": "privacy",
     "content/thanks.md": "thanks",
 }
@@ -1493,6 +1539,7 @@ def build():
     build_chapter_excerpts()
     build_errata_pages()
     build_review_page()
+    build_lists_page()
     build_press_page()
     build_404()
     build_sitemap()
