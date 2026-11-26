@@ -57,9 +57,9 @@ Paul G. de Jong is the author of Orbital Ring Engineering, a three-volume engine
 
 De Jong has worked as an electronics technician in medical ultrasound, in hydrogen energy when it was still a fringe topic, and as an inventor and software entrepreneur in San Francisco. His derivations are done in math software and checked against open-source Python simulations that readers can download and run.
 
-### Long bio (198 words)
+### Long bio (214 words)
 
-Paul G. de Jong is a Dutch-American author and entrepreneur. He took an early interest in chaos theory. In the 1990s he was a member of the International Association for Hydrogen Energy and attended its 10th World Hydrogen Energy Conference in Florida in 1994.
+Paul G. de Jong is a Dutch-American author and entrepreneur. In the early 1990s he attended many lectures on chaos theory and spent years reading about it and writing code to study it. In the same decade he was a member of the International Association for Hydrogen Energy and attended its 10th World Hydrogen Energy Conference in Florida in 1994.
 
 Settling in San Francisco in 1997, he founded several software companies: AnyTaxi, a direct user-to-provider dispatch system; Club Clock, an automated tour-booking platform; and KaraokeListMaker, a karaoke-hosting system with mobile requests.
 
