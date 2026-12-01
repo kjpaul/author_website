@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{#- The pre-order page (/preorder/). Everything on it follows series.json:
+    - the featured volume's purchase.kindle is the Amazon link. Empty: "Pre-orders open soon".
+    - status "published": the page turns into the buy page for the book. -#}
+{% block content %}{%- set p = vol.purchase or {} %}{%- set out = vol.status == 'published' %}
+<article class="arc-page preorder-page">
+  <header class="arc-header">
+    <div class="arc-cover">
+      <a href="{{ vol.links.overview }}"><img class="book-cover" src="{{ vol.cover_image | web_image }}" alt="Cover of {{ book.title }}, Volume {{ vol.number | roman }}: {{ vol.title }}, by {{ author.name }}"></a>
+    </div>
+    <div class="arc-intro">
+      <div class="section-eyebrow">{% if out %}Out now{% else %}Pre-order{% endif %}</div>
+      <h1>{{ book.title }}, Volume {{ vol.number | roman }}</h1>
+      <p class="lede"><em>{{ vol.title }}</em>. {{ vol.headline }}</p>
+      <p class="arc-meta">{% if out %}Released{% else %}On sale{% endif %} {{ vol.release_date | longdate }} &middot; {{ vol.pages }} pages &middot; Hardcover, paperback and Kindle</p>
+      {%- if out %}
+      {% with item=vol %}{% include "includes/buy-buttons.html" %}{% endwith %}
+      {%- elif p.kindle %}
+      <a class="btn btn-primary" href="{{ p.kindle }}" rel="noopener">Pre-order the Kindle edition on Amazon <span class="arrow">&rarr;</span></a>
+      {%- else %}
+      <span class="btn btn-primary btn-static" aria-disabled="true">Pre-orders open soon</span>
+      {%- endif %}
+    </div>
+  </header>
+
+  <div class="book-description arc-body">
+    {%- if not out %}
+    <h2>How it works</h2>
+    {%- if p.kindle %}
+    <p>The Kindle edition can be ordered on Amazon now. Amazon delivers it to your Kindle or the Kindle app on {{ vol.release_date | longdate }}.</p>
+    {%- else %}
+    <p>The Kindle edition will be open for pre-order on Amazon before the release. The form below sends one email when the book can be ordered.</p>
+    {%- endif %}
+    <p>The paperback and the hardcover go on sale on {{ vol.release_date | longdate }}, through Amazon and, for bookstores and libraries, IngramSpark.</p>
+    {%- endif %}
+
+    <h2>Editions</h2>
+    <ul>
+      <li><strong>Kindle.</strong>{% if out and p.kindle %} <a href="{{ p.kindle }}" rel="noopener">On Amazon</a>.{% elif p.kindle %} <a href="{{ p.kindle }}" rel="noopener">Pre-order on Amazon</a>.{% else %} Pre-orders open soon.{% endif %}{% if vol.isbns and vol.isbns.epub %} ISBN {{ vol.isbns.epub }}.{% endif %}</li>
+      <li><strong>Paperback{% if vol.prices and vol.prices.paperback %}, ${{ vol.prices.paperback }}{% endif %}.</strong>{% if p.paperback %} <a href="{{ p.paperback }}" rel="noopener">On Amazon</a>.{% else %} On sale {{ vol.release_date | longdate }}.{% endif %}{% if vol.isbns and vol.isbns.paperback %} ISBN {{ vol.isbns.paperback }}.{% endif %}</li>
+      <li><strong>Hardcover{% if vol.prices and vol.prices.hardcover %}, ${{ vol.prices.hardcover }}{% endif %}.</strong>{% if p.hardcover %} <a href="{{ p.hardcover }}" rel="noopener">On Amazon</a>.{% else %} On sale {{ vol.release_date | longdate }}.{% endif %}{% if vol.isbns and vol.isbns.hardcover %} ISBN {{ vol.isbns.hardcover }}.{% endif %}</li>
+    </ul>
+
+    <h2>About the book</h2>
+    <p>{{ vol.description }}</p>
+    <p>
+      {%- if vol.links.excerpt %}<a href="{{ vol.links.excerpt }}">Read Chapter One</a> &middot; {% endif -%}
+      <a href="{{ vol.links.overview }}">More about this volume</a>
+      {%- if not out %} &middot; <a href="/arc/">Apply for a free advance copy</a>{% endif %}
+    </p>
+  </div>
+
+  <section class="post-subscribe" aria-labelledby="preorder-notify-heading" style="max-width: 720px; margin-left: auto; margin-right: auto;">
+    <h2 id="preorder-notify-heading">{% if out %}Get one email when the next book goes on sale{% else %}Get one email when it goes on sale{% endif %}</h2>
+    {% with label="Get release news by email" %}{% include "includes/notify-form.html" %}{% endwith %}
+  </section>
+</article>{% endblock %}

@@ -17,3 +17,5 @@ The release date is 19 January 2027, filed at Bowker on 2026-11-10 as the public
 Also on release day: Volume I is already on the review page (`/review/`). Put the Amazon ASIN in the same volume's `review.amazon_asin`, then build and deploy on or after 19 January 2027. `build.py` leaves the Amazon review links out, and prints "Amazon accepts reviews from the release date", for as long as the date of the build is before the volume's `release_date`, so a build made earlier does not switch by itself. The other store links in that block (`goodreads`, `barnes_noble`, `kobo`, `apple_books`) add their buttons as soon as they are filled in.
 
 The catalog's `_notes` carry the same instructions.
+
+Release-day email (MailerLite): the footer needs the link "Manage email lists", address `https://pauldejong.com/lists/?e={$email}&t={$manage_token}`. Leave the "ARC_readers" group out of the release campaign; those readers get their own note that day.

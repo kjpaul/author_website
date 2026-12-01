@@ -76,10 +76,13 @@
         </label>
       </div>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAADV41gJX6q3KQgId" style="margin-bottom:1rem"></div>
-      <p class="arc-consent">By applying you agree to receive one email to confirm your address and, if you are sent a copy, the download link and three short notes about the book. Your address is used for nothing else unless you tick the box below. Every email has an unsubscribe link. See the <a href="/privacy/">privacy page</a>.</p>
-      <div class="form-group arc-checks arc-newsletter">
-        <label><input type="checkbox" name="newsletter" value="yes"> Also send me news about the series, a few emails a year.</label>
-      </div>
+      <p class="arc-consent">By applying you agree to receive one email to confirm your address and, if you are sent a copy, the download link and three short notes about the book. Your address is used for nothing else unless you tick a box below. Every email has an unsubscribe link. See the <a href="/privacy/">privacy page</a>.</p>
+      <fieldset class="form-group arc-checks arc-newsletter">
+        <legend>Also subscribe me to (optional):</legend>
+        <label><input type="checkbox" name="lists" value="vol1"> Book releases</label>
+        <label><input type="checkbox" name="lists" value="progress"> Monthly news</label>
+        <label><input type="checkbox" name="lists" value="blog"> Blog</label>
+      </fieldset>
       <button type="submit" class="btn btn-primary">Apply for a copy <span class="arrow">&rarr;</span></button>
       <div id="form-status" role="status" aria-live="polite"></div>
     </form>

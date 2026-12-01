@@ -1,10 +1,29 @@
-{#- The release-news (notify-me) form. Context: label (optional) -#}
+{#- The email sign-up form. Context, all optional:
+    label         the form's accessible name
+    default_list  the box ticked at the start: "book" (default), "news" or "blog"
+    button        the button text (default "Notify me on release")
+    The values of the tick boxes are the list keys the server knows (functions/index.js, CHECKBOX_TO_GROUP_ENV). -#}
+{%- set dl = default_list or 'book' %}
 <form class="notify-form" id="notify" data-notify-form aria-label="{{ label or 'Get release news by email' }}">
+  <div class="notify-form-lists" role="group" aria-label="Email lists">
+    <span class="notify-form-lists-label">Subscribe to:</span>
+    <label><input type="checkbox" name="lists" value="vol1"{% if dl == 'book' %} checked{% endif %}> Book releases</label>
+    <label><input type="checkbox" name="lists" value="progress"{% if dl == 'news' %} checked{% endif %}> Monthly news</label>
+    <label><input type="checkbox" name="lists" value="blog"{% if dl == 'blog' %} checked{% endif %}> Blog</label>
+  </div>
   <input class="notify-form-input" type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email address">
   <button class="btn btn-primary notify-form-submit" type="submit">
-    Notify me on release
+    {{ button or 'Notify me on release' }}
     <span class="arrow">&rarr;</span>
   </button>
-  <p class="notify-form-note">Release news, and an occasional note on how the books are going.</p>
+  <div style="position:absolute;left:-9999px" aria-hidden="true">
+    <label>Leave this field blank
+      <input type="text" name="website" tabindex="-1" autocomplete="off">
+    </label>
+  </div>
+  {#- Cloudflare Turnstile. "interaction-only" keeps the box out of sight unless Cloudflare needs the visitor to click it. -#}
+  <div class="cf-turnstile notify-form-turnstile" data-sitekey="0x4AAAAAADV41gJX6q3KQgId" data-appearance="interaction-only"></div>
   <p class="notify-form-status" data-notify-status role="status" aria-live="polite"></p>
+  <p class="notify-form-manage"><a href="/lists/">Manage email lists</a></p>
 </form>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>

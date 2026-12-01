@@ -48,6 +48,18 @@
       e.preventDefault();
       const email = input.value.trim();
       if (!email) return;
+      // The lists the reader ticked. A form without tick boxes joins Book releases.
+      const boxes = form.querySelectorAll('input[name="lists"]');
+      const groups = boxes.length
+        ? Array.from(boxes).filter((b) => b.checked).map((b) => b.value)
+        : ['vol1'];
+      if (groups.length === 0) {
+        if (status) {
+          status.textContent = 'Tick at least one list.';
+          status.className = 'notify-form-status is-error';
+        }
+        return;
+      }
       submit.disabled = true;
       if (status) {
         status.textContent = 'Submitting…';
@@ -57,11 +69,16 @@
         const r = await fetch('/api/subscribe', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email, groups: ['vol1', 'progress'] }),
+          body: JSON.stringify({
+            email,
+            groups,
+            website: form.querySelector('[name="website"]')?.value || '',
+            turnstileToken: form.querySelector('[name="cf-turnstile-response"]')?.value || '',
+          }),
         });
         if (r.ok) {
           if (status) {
-            status.textContent = 'Thanks. Check your email to confirm.';
+            status.textContent = `An email from "Paul G. de Jong" is on its way to ${email}. You are not on the list yet. Click the confirmation button in that email to join.`;
             status.className = 'notify-form-status is-success';
           }
           form.reset();
@@ -71,7 +88,9 @@
             status.textContent =
               data.error === 'invalid_email'
                 ? 'That email address looks invalid.'
-                : 'Something went wrong. Please try again.';
+                : (data.error === 'captcha_missing' || data.error === 'captcha_failed')
+                  ? 'Please complete the verification box and try again.'
+                  : 'Something went wrong. Please try again.';
             status.className = 'notify-form-status is-error';
           }
         }
@@ -82,6 +101,7 @@
         }
       } finally {
         submit.disabled = false;
+        if (window.turnstile) window.turnstile.reset();
       }
     });
   });

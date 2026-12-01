@@ -378,6 +378,27 @@ article li,
   color: var(--muted);
   min-height: 1em;
 }
+.notify-form-lists {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+}
+.notify-form-lists label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.notify-form-lists input[type="checkbox"] { width: auto; margin: 0; accent-color: var(--accent); }
+.notify-form-lists-label { color: var(--muted); }
+.notify-form-turnstile { flex-basis: 100%; }
+.notify-form-turnstile:empty { display: none; }
+.notify-form-manage { flex-basis: 100%; margin: 0; font-size: 0.85rem; }
+.lists-checks label { align-items: flex-start; }
+.lists-checks input[type="checkbox"] { margin-top: 0.3rem; flex: none; }
+.lists-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.5rem; }
+/* display:flex above and on .arc-checks label would otherwise beat the hidden attribute */
+.lists-actions[hidden], .lists-checks label[hidden] { display: none; }
+.post-subscribe { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .notify-form-note {
   flex-basis: 100%;
   margin: 0.1rem 0 0;

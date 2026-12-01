@@ -287,7 +287,7 @@ What is also real is that we currently have no way to exploit any of it at meani
 
 An orbital ring changes this equation entirely. A mass driver on an orbital ring can launch cargo at up to 30 km/s with no propellant expenditure. Combined with Earth's orbital velocity of roughly 30 km/s, this gives a total velocity of approximately 60 km/s for objects launched during favorable alignment windows. For comparison, the Voyager spacecraft are traveling at about 17 km/s. A mass-driver-launched cargo vessel at 60 km/s could reach Mars in weeks rather than months, Jupiter in months rather than years, and could sustain annual resupply missions to deep space destinations.
 
-The orbital ring would also support millions of passengers per day traveling to and from orbit, create a platform for terawatts of solar power generation, and provide the launch infrastructure needed for planetary defense at a scale that is currently impossible. We will explore all of these capabilities in detail in later chapters.
+The orbital ring would also support tens of millions of passengers a year traveling to and from orbit, create a platform for terawatts of solar power generation, and provide the launch infrastructure needed for planetary defense at a scale that is currently impossible. We will explore all of these capabilities in detail in later chapters.
 
 But the first point to establish is the simplest one: the solar system is worth reaching. The resources are there. The science is there. The destinations are there. What is missing is the transportation system.
 

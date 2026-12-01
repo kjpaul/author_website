@@ -2,7 +2,7 @@
 {%- set p = item.purchase or {} -%}
 <div class="launch-actions buy-actions">
   {%- if p.kindle %}
-  <a class="btn btn-primary" href="{{ p.kindle }}" rel="noopener">Kindle</a>
+  <a class="btn btn-primary" href="{{ p.kindle }}" rel="noopener">{% if item.status == 'pre_order' %}Pre-order on Kindle{% else %}Kindle{% endif %}</a>
   {%- endif %}
   {%- if p.paperback %}
   <a class="btn {% if p.kindle %}btn-ghost{% else %}btn-primary{% endif %}" href="{{ p.paperback }}" rel="noopener">Paperback{% if item.prices and item.prices.paperback %} &middot; ${{ item.prices.paperback }}{% endif %}</a>

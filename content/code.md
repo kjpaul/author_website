@@ -34,5 +34,3 @@ The first command installs the packages. The second prints the list of cases. Th
 ## Change the assumptions
 
 The code is published so that the numbers can be checked. Change an assumption, run the case again, and see what happens to the result. If you find an error in the code or in the book, please report it on the [errata page](/errata/). Improvements to the code are welcome as pull requests on GitHub.
-
-I also plan to publish the MathCAD worksheets behind the derivations.

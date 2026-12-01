@@ -863,6 +863,34 @@ def build_errata_pages():
     )
 
 
+def build_preorder_page():
+    """The pre-order page for the featured volume (/preorder/). It shows the Amazon
+    link from the volume's purchase.kindle in series.json, or "Pre-orders open
+    soon" while that is empty, and becomes the buy page once the volume is published."""
+    track, book, vol = featured_book()
+    if not (book and vol):
+        return
+    out = vol.get("status") == "published"
+    out_path = os.path.join(OUTPUT_DIR, "preorder", "index.html")
+    pub = publication_details(book, vol, track)
+    render_template(
+        "pages/preorder.html",
+        out_path,
+        title=("Buy " if out else "Pre-order ") + pub["full_title"],
+        description=(
+            f"{'Buy' if out else 'Pre-order'} {book['title']}, Volume {to_roman(vol['number'])}, by {AUTHOR.get('name', '')}: "
+            f"{'released' if out else 'on sale'} {longdate(vol.get('release_date'))} in hardcover, paperback and Kindle."
+        ),
+        book=book,
+        vol=vol,
+        track=track,
+        pub=pub,
+        og_type="book",
+        og_image=vol.get("cover_image") or None,
+        schema=[book_schema(pub, page_url_for(out_path))],
+    )
+
+
 def build_lists_page():
     """The page where a reader manages their email lists (/lists/). The work is
     done by static/js/lists.js and handleLists in functions/index.js. The offer
@@ -1539,6 +1567,7 @@ def build():
     build_chapter_excerpts()
     build_errata_pages()
     build_review_page()
+    build_preorder_page()
     build_lists_page()
     build_press_page()
     build_404()

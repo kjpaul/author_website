@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block head_extra %}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+{% endblock %}
+{% block content %}<article class="lists-page"{% if arc_open %} data-arc-open="1"{% endif %}>
+  <h1>Manage email lists</h1>
+  <p>Choose which emails you get from me. You can change this at any time.</p>
+
+  <p id="lists-loading" class="text-muted">Loading&hellip;</p>
+
+  {#- Shown when the page is opened without a personal link, or with one that does not work -#}
+  <section id="lists-request" hidden>
+    <p id="lists-request-note" class="text-muted" hidden></p>
+    <p>Type the address you signed up with. I will email you a link that opens your lists.</p>
+    <form id="lists-request-form" novalidate>
+      <div class="form-group">
+        <label for="lists-request-email">Email</label>
+        <input type="email" id="lists-request-email" name="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+      </div>
+      <div style="position:absolute;left:-9999px" aria-hidden="true">
+        <label>Leave this field blank
+          <input type="text" name="website" tabindex="-1" autocomplete="off">
+        </label>
+      </div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAADV41gJX6q3KQgId" style="margin-bottom:1rem"></div>
+      <button type="submit" class="cta">Email me my link</button>
+      <div id="lists-request-status" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+
+  {#- Shown when the page is opened from a personal link -#}
+  <section id="lists-manage" hidden>
+    <p>Lists for <strong id="lists-email"></strong></p>
+    <p id="lists-note" class="text-muted" hidden></p>
+    <form id="lists-form" novalidate>
+      <fieldset class="arc-checks lists-checks">
+        <legend>Your lists</legend>
+        <label><input type="checkbox" name="lists" value="vol1"> <span><strong>Book releases.</strong> One email when a book is about to go on sale.</span></label>
+        <label><input type="checkbox" name="lists" value="progress"> <span><strong>Monthly news.</strong> One email a month on how the books are going.</span></label>
+        <label><input type="checkbox" name="lists" value="blog"> <span><strong>Blog.</strong> An email when a new post goes up.</span></label>
+        <label id="lists-arc-row" hidden><input type="checkbox" name="arc" value="yes"> <span id="lists-arc-text"></span></label>
+      </fieldset>
+      <p id="lists-arc-reader" hidden>You are an advance reader of <em>Orbital Ring Engineering, Volume I</em>. That is four emails in all: the copy, then three short notes.</p>
+      <p class="lists-actions" id="lists-actions">
+        <button type="submit" class="cta">Save</button>
+        <button type="button" id="lists-unsubscribe" class="cta cta-ghost">Unsubscribe from everything</button>
+      </p>
+      <div id="lists-status" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+</article>
+<script src="/js/lists.js" defer></script>
+{% endblock %}

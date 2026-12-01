@@ -21,7 +21,7 @@ The intent is that a reader with no prior aerospace background can follow the ar
 
 ## Sample chapter
 
-[Read Chapter One, What's Out There](/books/orbital-ring/chapter-one/). The form above adds you to the release-news list: one email for each book as it goes on sale, and an occasional note on how the books are going.
+[Read Chapter One, What's Out There](/books/orbital-ring/chapter-one/). The form above adds you to the Book releases list: one email when a book is about to go on sale.
 
 ## References
 

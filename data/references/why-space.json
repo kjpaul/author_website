@@ -1228,7 +1228,7 @@
         },
         {
           "num": 5,
-          "text": "Ring parameters at 250 km altitude. All values from Volume III design review, verified against MathCAD worksheets. Retrograde equatorial: v_cable = 8,543 m/s, v_rel = 9,026 m/s, m_cable_hw = 125,432 kg/m, m_ring = 137,432 kg/m, T = 892 GN, A_CNT = 71.4 m², mass ratio 10.45:1, circumference = 41,646 km. Retrograde is preferred over prograde (v_cable = 8,622 m/s, m_ring = 112,658 kg/m, T = 710 GN) because it eliminates the subsonic zone during mass driver launches. See Volume III, Chapter 8 for the full retrograde analysis and Table 8.1 for the comparison."
+          "text": "Ring parameters at 250 km altitude. All values from Volume III design review, verified against worksheet calculations. Retrograde equatorial: v_cable = 8,543 m/s, v_rel = 9,026 m/s, m_cable_hw = 125,432 kg/m, m_ring = 137,432 kg/m, T = 892 GN, A_CNT = 71.4 m², mass ratio 10.45:1, circumference = 41,646 km. Retrograde is preferred over prograde (v_cable = 8,622 m/s, m_ring = 112,658 kg/m, T = 710 GN) because it eliminates the subsonic zone during mass driver launches. See Volume III, Chapter 8 for the full retrograde analysis and Table 8.1 for the comparison."
         },
         {
           "num": 6,

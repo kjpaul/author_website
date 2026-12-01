@@ -12,11 +12,14 @@ excerpt: "Your email address is confirmed. What happens next depends on what you
 
 What happens next depends on what you asked for.
 
-- If you asked for release news: one email when *Orbital Ring Engineering, Volume I* goes on sale on 19 January 2027, and one for each book after it. Nothing in between.
-- If you asked for progress notes: an occasional note on how the books are going, a few times a year.
-- If you applied for an advance copy: I read every application myself. If you are sent a copy, the download link for the book and the Reader's Guide arrives from early December. Applying did not add you to my newsletter unless you ticked that box.
+- Book releases: one email when a book is about to go on sale. The first is *Orbital Ring Engineering, Volume I*, on sale 19 January 2027.
+- Monthly news: one email a month on how the books are going.
+- Blog: an email when a new post goes up.
+- Advance copies: I read every application myself. If you are sent a copy, the download link for the book and the Reader's Guide arrives from early December. Applying did not add you to any other list unless you ticked its box.
 
-Every email has an unsubscribe link at the bottom.
+To see which lists you are on, and to join or leave any of them, use the button below. The same link is at the bottom of this site, and every email has an unsubscribe link.
+
+<p><a class="cta" href="/lists/">Manage email lists</a></p>
 
 Paul
 

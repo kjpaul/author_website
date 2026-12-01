@@ -10,6 +10,16 @@
     ],
     "redirects": [
       {
+        "source": "/pre-order",
+        "destination": "/preorder",
+        "type": 301
+      },
+      {
+        "source": "/pre-order/",
+        "destination": "/preorder",
+        "type": 301
+      },
+      {
         "source": "/book",
         "destination": "/series/technical/orbital-rings/",
         "type": 301

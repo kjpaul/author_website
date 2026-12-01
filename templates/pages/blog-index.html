@@ -14,4 +14,8 @@
     <p class="excerpt">{{ post.excerpt | truncate_excerpt }}</p>
   </li>
 {% endfor %}
-</ul>{% endblock %}
+</ul>
+<section class="post-subscribe" aria-labelledby="post-subscribe-heading">
+  <h2 id="post-subscribe-heading">Get new posts by email</h2>
+  {% with label="Get new blog posts by email", default_list="blog", button="Subscribe" %}{% include "includes/notify-form.html" %}{% endwith %}
+</section>{% endblock %}

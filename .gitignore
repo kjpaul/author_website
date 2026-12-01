@@ -124,3 +124,7 @@ backups/
 
 # Fonts for the share image script (downloaded from Google Fonts; the script falls back to system fonts without them)
 tools/fonts/
+
+# Working notes from the site review of 23 November 2026
+SITE_CHANGES_2026-11-23.md
+SITE_REVIEW_2026-11-23.md

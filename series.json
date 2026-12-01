@@ -99,9 +99,18 @@
           "chapters": 19,
           "pages": 490,
           "headline": "Orbital rings? Mass drivers? Space elevators? This book has the numbers.",
-          "description": "Volume I is the complete design review, and the volume to read first. It takes the ring as a whole, at one altitude, with one cable, one bearing, one set of motors and one power system, and asks whether it all works together. The answer is mostly yes, with the caveats stated, and the open questions are listed for the team that eventually builds the ring. Volumes II and III carry the derivations behind the numbers: the first principles and the launch technologies.",
+          "description": "Volume I is the complete design review, and the volume to read first. It takes the ring as a whole, at one altitude, with one cable, one bearing, one set of motors and one power system, and asks whether it all works together. The answer is mostly yes, with important caveats. Volumes II and III carry the derivations behind the numbers: the first principles and the launch technologies.",
           "store_description": "Orbital rings? Mass drivers? Space elevators? This book has the numbers.\n\nAn orbital ring is a cable moving faster than orbital speed inside a stationary casing, held up by its own momentum and anchored to the ground from 700 km up. Trolley cars ride the anchor lines to the ring. A mass driver on the ring launches spacecraft at up to 30 km/s, and space elevators bring people home. The launch needs no rocket and no propellant. It is mass transit into space, designed to carry tens of millions of passengers a year.\n\nVolume I is the design review, and the volume to read first. It sets the altitude at 700 km, integrates every subsystem, and specifies the carbon nanotube cable, the superconducting magnetic bearing that carries the casing, the linear induction motors that bring the cable to speed in about a year, the power system, the mass driver, the anchor lines, the space elevators and their pods, and the cryogenic system. It analyzes how the ring can fail, determines its load capacity, scales the design to the Moon, Mars and the asteroids, and sets out what the ring launches and why. The final chapter states the conclusions, lists the open questions, and ranks what gets built first.\n\nThe orbital ring is a huge engineering challenge. So was the transcontinental railroad when the state of the art was wagon trails. The design rests on two assumptions: mass-produced 25 GPa carbon nanotube yarn, and a mass driver that releases at 10 km/s and more. The book states both and lists what else is still open. Every number comes from a derivation in the book or from the open-source simulation code at pauldejong.com/code.\n\nThis is the first of three volumes on the orbital ring, and the scientific background of the Astronomy's Shocking Twist hard science fiction series.",
           "cover_image": "/images/covers/orbital-ring-vol-1-cover.png",
+          "foreword": {
+            "by": "",
+            "credit_line": ""
+          },
+          "cover_credits": {
+            "design": "",
+            "photo": ""
+          },
+          "back_cover_copy": "",
           "release_date": "2027-01-19",
           "isbns": {
             "hardcover": "979-8-9932868-6-0",
