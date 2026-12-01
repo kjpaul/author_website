@@ -60,7 +60,7 @@
       });
       const json = await resp.json().catch(() => ({}));
       if (resp.ok && json.ok) {
-        show("success", `An email from "Paul G. de Jong" is on its way to ${payload.email}. Your application is not complete yet. Click the confirmation button in that email to finish it.`);
+        show("success", `An email from "Paul G. de Jong" is on its way to ${payload.email}. If it has a confirmation button, your application is not complete until you click it.`);
         formEl.reset();
       } else if (json.error === "captcha_failed" || json.error === "captcha_missing") {
         show("error", "Please complete the verification box and try again.");

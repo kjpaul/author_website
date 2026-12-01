@@ -78,7 +78,7 @@
         });
         if (r.ok) {
           if (status) {
-            status.textContent = `An email from "Paul G. de Jong" is on its way to ${email}. You are not on the list yet. Click the confirmation button in that email to join.`;
+            status.textContent = `An email from "Paul G. de Jong" is on its way to ${email}. If it has a confirmation button, you are not on the list until you click it.`;
             status.className = 'notify-form-status is-success';
           }
           form.reset();
