@@ -18,7 +18,7 @@ excerpt: "An introduction to the orbital ring as a floating highway to space."
 
 ![](@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF9mZWF0dXJlZF9pbWFnZSIsInNldHRpbmdzIjp7fX0=@)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### Introduction
 
@@ -98,7 +98,7 @@ The book, Orbital Ring Engineering is available now at [https://www.orbitalring.
 
 To keep up to date with all the books in the *Astronomy's Shocking Twist* series, please sign up for the mailing list at [https://newsletter.orbitalring.space/](https://newsletter.orbitalring.space/)
 
-You can also support the author and follow these posts and more on *Patreon* at [https://www.patreon.com/c/kjpaul](https://www.patreon.com/c/kjpaul)
+You can also support the author and follow these posts and more on *Patreon* at [https://www.patreon.com/cw/pauldejong](https://www.patreon.com/cw/pauldejong)
 
 ### Further Reading
 

@@ -18,7 +18,7 @@ excerpt: "A follow-up to The Gravity Well: tethered rings, launch loops, space f
 
 ![](@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF9mZWF0dXJlZF9pbWFnZSIsInNldHRpbmdzIjp7fX0=@)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 This article continues the exploration of **Space Transit Systems** from the previous article [Chapter Three: The Gravity Well](https://www.orbitalring.space/blog/chapter-three-gravity-well/), and expands into space transit infrastructures such as tethered rings, launch loops, space fountains, space elevators and The SkyHook.
 
@@ -160,8 +160,8 @@ Even then, a space elevator would only make sense if there is an atmosphere. On 
 
 Keep following our blog, check out our social media spaces for further content and interaction, and don't forget to get yourself a copy of the book [Orbital Ring Engineering](https://www.orbitalring.space/buy-book/), available both in hard cover and Kindle versions!
 
-This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/kjpaul/).
-The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/)!
+This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/cw/pauldejong).
+The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong)!
 
 ## JOIN the newsletter
 

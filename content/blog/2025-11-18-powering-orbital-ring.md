@@ -22,7 +22,7 @@ excerpt: "How perovskite solar cells could power an orbital ring and send energy
 
 Image credit: [https://www.solliance.eu/2019/announcing-epki-the-european-perovskite-initiative/](https://www.solliance.eu/2019/announcing-epki-the-european-perovskite-initiative/)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### More about **Perovskites**
 

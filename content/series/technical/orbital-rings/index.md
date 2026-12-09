@@ -18,7 +18,7 @@ This three-volume series is that reference.
 
 - **Volume I: Space Mass Transit Complete Design Review.** A full design review of an integrated orbital ring with mass driver and space elevator. Materials, power, control, orbital mechanics, construction sequencing, failure modes. The volume to read first.
 
-- **Volume II: First Principles: Orbital Mechanics, Materials Science, and Electrical Systems.** The groundwork the series builds on, derived from scratch. Written at the level of an undergraduate textbook. Every result is derived. Every derivation is shown.
+- **Volume II: First Principles: Orbital Mechanics, Materials Science, and Electrical Systems.** The groundwork the series builds on, derived from scratch. Every result is derived. Every derivation is shown.
 
 - **Volume III: Mass Transit Launch Technologies: Levitation, Linear Motors, Mass Drivers, and Space Elevators.** The systems of the ring in detail: the magnetic levitation that carries the casing, the linear motors that deploy the ring, the mass driver, and the space elevators.
 

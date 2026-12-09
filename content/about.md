@@ -14,7 +14,7 @@ excerpt: "Paul G. de Jong is the author of Orbital Ring Engineering and the Astr
 
 Paul G. de Jong has been thinking about orbital rings and space infrastructure for more than ten years. The book series is the long version of that thought.
 
-The series is called *Astronomy's Shocking Twist*. It is ten parts in two tracks. The technical track is five non-fiction works on space infrastructure: orbital rings, mass drivers, space elevators, ion propulsion, generational ships and large-scale space habitation, written to serve as undergraduate textbooks. Several of them run to more than one volume. The hard science fiction track is five novels that share one universe and use the technology the textbooks describe. The two tracks reinforce each other. The fiction tells a story that could happen, and the technical books show how it could be done, with real materials and real numbers.
+The series is called *Astronomy's Shocking Twist*. It is ten parts in two tracks. The technical track is five non-fiction works on space infrastructure: orbital rings, mass drivers, space elevators, ion propulsion, generational ships and large-scale space habitation. Several of them run to more than one volume. The hard science fiction track is five novels that share one universe and use the technology the technical works describe. The two tracks reinforce each other. The fiction tells a story that could happen, and the technical books show how it could be done, with real materials and real numbers.
 
 *Orbital Ring Engineering*, in three volumes, is the engineering: the complete design review in Volume I, the first principles in Volume II and the launch technologies in Volume III. Volume I is the one to read first. The companion book *Why Space: Apollo, the Lost Decades, the New Space Race, and the Infrastructure Worth Building* is the economic case for mass transit to space, written for a generally educated reader; no engineering degree is needed to follow the arguments. A volume on construction is planned for after the fiction series is complete.
 
@@ -49,4 +49,4 @@ He reads every email and answers, though not always quickly.
 
 - [GitHub](https://github.com/kjpaul/orbitalring): the simulation code
 - [Amazon author page](https://www.amazon.com/author/paul-g-de-jong): the books and their reviews
-- [LinkedIn](https://www.linkedin.com/in/paul-g-de-jong/) and [Patreon](https://www.patreon.com/kjpaul/)
+- [LinkedIn](https://www.linkedin.com/in/paul-g-de-jong/) and [Patreon](https://www.patreon.com/cw/pauldejong)

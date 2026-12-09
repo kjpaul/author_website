@@ -20,7 +20,7 @@ excerpt: "What perovskites are, and why they turn up in papers on solar cells, c
 
 Perovskite Locality: Magnet Cove, Hot Spring County, Arkansas, USA. Ex. American Museum of Natural History, Clarence Bement collection, donated in 1910. Rob Lavinsky, iRocks.com – [CC-BY-SA-3.0, CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), via Wikimedia Commons
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### Introduction
 

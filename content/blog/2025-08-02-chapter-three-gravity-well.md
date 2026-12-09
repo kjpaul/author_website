@@ -20,7 +20,7 @@ excerpt: "The gravity well, the history and pioneers of space mass transit, and 
 
 ![](@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF9mZWF0dXJlZF9pbWFnZSIsInNldHRpbmdzIjp7fX0=@)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ## Orbital Rings: The Ultimate Space Transit System
 
@@ -150,8 +150,8 @@ Keep following this blog, and don't forget to check out the first book of the ha
 
 
 
-This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/kjpaul/).
-The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/)!
+This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/cw/pauldejong).
+The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong)!
 
 ## JOIN the newsletter
 

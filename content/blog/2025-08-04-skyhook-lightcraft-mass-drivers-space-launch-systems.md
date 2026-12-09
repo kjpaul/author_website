@@ -26,7 +26,7 @@ excerpt: "Skyhooks, lightcraft, mass drivers, and other current and proposed spa
 
 Non-rotating Skyhook Earth-moon Transportation System. Source: NASA/CP-2000-210429. Author: D. Smitherman. WikiMedia Commons Public Domain [https://en.wikipedia.org/wiki/File:Non-rotating_Skyhook_Earth-moon_Transportation_System.jpg](https://en.wikipedia.org/wiki/File:Non-rotating_Skyhook_Earth-moon_Transportation_System.jpg)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### The Skyhook
 
@@ -282,8 +282,8 @@ In the realm of space exploration and travel, various launch systems have been p
 
 Keep following our blog, check out our social media spaces for further content and interaction, and don't forget to get a copy of the book [Orbital Ring Engineering](https://www.orbitalring.space/buy-book/), available both in hard cover and Kindle versions!
 
-This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/kjpaul/).
-The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/)!
+This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/cw/pauldejong).
+The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong)!
 
 ## JOIN the newsletter
 

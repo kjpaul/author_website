@@ -16,7 +16,7 @@ excerpt: "From early astronomy to today's space travel: the methods people have 
 
 ![](@ET-DC@eyJkeW5hbWljIjp0cnVlLCJjb250ZW50IjoicG9zdF9mZWF0dXJlZF9pbWFnZSIsInNldHRpbmdzIjp7fX0=@)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### From Science to Science Fiction to Science
 
@@ -108,8 +108,8 @@ O’Neill’s ideas captured the public’s imagination and inspired a generatio
 
 He co-founded **The Planetary Society**, an organization dedicated to advancing space science and exploration. One of his most enduring legacies is the **Pale Blue Dot**, an iconic image of Earth taken by Voyager 1 at his suggestion, which he later used as the foundation for his book of the same name, a profound reflection on humanity’s place in the cosmos. Sagan’s ability to bridge the gap between science and the public inspired generations of scientists, fostering a widespread appreciation for the vastness and wonder of the universe. His work continues to influence discussions on the search for extraterrestrial life, planetary exploration, and the future of humanity in space.
 
-This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/kjpaul/).
-The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/)!
+This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/cw/pauldejong).
+The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong)!
 
 ## JOIN the newsletter
 

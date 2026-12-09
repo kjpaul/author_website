@@ -21,7 +21,7 @@ excerpt: "Scientists worked out orbital mechanics. Science fiction writers were 
 
 Public domain image courtesy or PxHere. [https://pxhere.com/en/photo/1246692](https://pxhere.com/en/photo/1246692)
 
-This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/kjpaul/). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/).
+This post is the abstract of a long-form article I shared to my supporters on [Patreon](https://www.patreon.com/cw/pauldejong). If you are interested in the full content, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong).
 
 ### The Role of Science Fiction in Advancing Space Infrastructure Concepts
 
@@ -191,8 +191,8 @@ Building an orbital ring is a colossal challenge, but what are the benefits? Wha
 **The Impact of Rockets on the Atmosphere**
 One of the first things to understand is that the current system for getting into space is very limited. Compared to commercial aviation, the number of rocket launches that occur today is minuscule, and their impacts are currently negligible. However, what will happen when we begin to establish colonies on the Moon or Mars, create factories in near-Earth microgravity, and when space tourism becomes common? How many rockets can we launch per day without causing significant damage to our protective ozone layer and other areas of our atmosphere?
 
-This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/kjpaul/).
-The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/kjpaul/)!
+This blog post is an abstract from a full article I published on [my Patreon page](https://www.patreon.com/cw/pauldejong).
+The original article is locked, and available to all Patreon supporters. To get the full content and to support my work as author, [please consider supporting me on Patreon](https://www.patreon.com/cw/pauldejong)!
 
 ## JOIN the newsletter
 
